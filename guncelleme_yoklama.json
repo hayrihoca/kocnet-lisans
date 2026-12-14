@@ -178,6 +178,23 @@
         ],
         "iyilestirmeler": []
       }
+    },
+    {
+      "kod": "YT-20261214-1208",
+      "surum": "1.0.11",
+      "indirme": "https://raw.githubusercontent.com/hayrihoca/kocnet-lisans/main/dosyalar_yoklama/YoklamaTakip-1.0.11.zip",
+      "sha256": "b36cb3fb1d161cc59e86e67d73c558d26e2c36aa188ba6b4ef89aba7ca0a377a",
+      "zorunlu_mu": false,
+      "tarih": "2026-12-14 12:08",
+      "notlar": {
+        "yeni_ozellikler": [
+          "Yan Masa Verileri ekranına \"Masa Planı\" sekmesi eklendi: yan masadaki salonlar, deneme salonları ve kimin hangi masada oturduğu görünür; her \"Verileri Al\"da kendiliğinden güncellenir (salt okunur)"
+        ],
+        "duzeltmeler": [],
+        "iyilestirmeler": [
+          "Yan Masa Verileri üst satırında kaç öğrencinin masada oturduğu da yazıyor"
+        ]
+      }
     }
   ]
 }
