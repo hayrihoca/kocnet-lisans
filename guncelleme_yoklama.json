@@ -195,6 +195,22 @@
           "Yan Masa Verileri üst satırında kaç öğrencinin masada oturduğu da yazıyor"
         ]
       }
+    },
+    {
+      "kod": "YT-20261214-1502",
+      "surum": "1.0.12",
+      "indirme": "https://raw.githubusercontent.com/hayrihoca/kocnet-lisans/main/dosyalar_yoklama/YoklamaTakip-1.0.12.zip",
+      "sha256": "36c909e6eb76bfa478a77e78282bca5507d227053f281af13038e1dbf5c386fe",
+      "zorunlu_mu": false,
+      "tarih": "2026-12-14 15:02",
+      "notlar": {
+        "yeni_ozellikler": [
+          "Sol menüdeki Masa Planı artık yan masanın GÜNCEL planını gösteriyor: her \"Verileri Al\"da kendiliğinden yenilenir, ekran açılınca veri eskiyse yan masadan kendisi çeker (salt okunur; masa değişiklikleri yan masadan yapılır)",
+          "Masa Planı'nın üstünde \"Yan Masa (güncel)\" / \"Bu bilgisayarın planı\" seçimi ve \"↻ Yan Masadan Al\" düğmesi var; bu bilgisayarın kendi planı silinmez"
+        ],
+        "duzeltmeler": [],
+        "iyilestirmeler": []
+      }
     }
   ]
 }
