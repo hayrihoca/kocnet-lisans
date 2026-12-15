@@ -211,6 +211,26 @@
         "duzeltmeler": [],
         "iyilestirmeler": []
       }
+    },
+    {
+      "kod": "YT-20261215-1145",
+      "surum": "1.0.13",
+      "indirme": "https://raw.githubusercontent.com/hayrihoca/kocnet-lisans/main/dosyalar_yoklama/YoklamaTakip-1.0.13.zip",
+      "sha256": "2c85e2eac869dff1b619450773311d79140f693f9c3d1cbea6c78455ef18e4f5",
+      "zorunlu_mu": false,
+      "tarih": "2026-12-15 11:45",
+      "notlar": {
+        "yeni_ozellikler": [
+          "Yan Masa Verileri > \"Verileri Al\" artık HER ŞEYİ ana bilgisayara geçiriyor: öğrenci listesi, salonlar, masalar ve devamsızlık bütün ekranlarda yan masadakiyle aynı olur"
+        ],
+        "duzeltmeler": [
+          "\"Bul\" düğmesi artık bu bilgisayarın kendisini yan masa sanmıyor"
+        ],
+        "iyilestirmeler": [
+          "Ana bilgisayarda elle değişiklik yapılmışsa üzerine yazılmadan önce kalıcı yedek alınır",
+          "Masa Planı tek plana döndü: \"Yan Masa / Bu bilgisayarın planı\" seçimi kaldırıldı"
+        ]
+      }
     }
   ]
 }
